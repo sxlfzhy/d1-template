@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "cd4f093b-c078-4ba0-8ec5-3f2735610ff3",
+			"database_name": "waline-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
